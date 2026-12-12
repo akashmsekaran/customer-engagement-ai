@@ -1,0 +1,207 @@
+message_id,customer_id,channel,message_text,sentiment,message_date
+MSG1_1,CUST001,WhatsApp,I am not satisfied with the service,Positive,2026-12-08 08:50:00.083701
+MSG1_2,CUST001,WhatsApp,I am interested in your product,Positive,2026-12-09 08:50:00.083701
+MSG1_3,CUST001,WhatsApp,I am interested in your product,Positive,2026-12-10 08:50:00.083701
+MSG2_1,CUST002,WhatsApp,I need more information,Neutral,2026-10-01 08:50:00.083701
+MSG2_2,CUST002,WhatsApp,I am happy with your service,Neutral,2026-10-02 08:50:00.083701
+MSG3_1,CUST003,Call,I am interested in your product,Negative,2026-11-22 08:50:00.083701
+MSG3_2,CUST003,Call,I am happy with your service,Negative,2026-11-23 08:50:00.083701
+MSG4_1,CUST004,WhatsApp,Please share the price details,Negative,2026-10-24 08:50:00.083701
+MSG4_2,CUST004,WhatsApp,I am interested in your product,Negative,2026-10-25 08:50:00.083701
+MSG4_3,CUST004,WhatsApp,I am interested in your product,Negative,2026-10-26 08:50:00.083701
+MSG5_1,CUST005,WhatsApp,I am happy with your service,Neutral,2026-11-29 08:50:00.083701
+MSG5_2,CUST005,WhatsApp,Please share the price details,Neutral,2026-11-30 08:50:00.083701
+MSG6_1,CUST006,WhatsApp,I am happy with your service,Neutral,2026-11-21 08:50:00.083701
+MSG6_2,CUST006,WhatsApp,I am interested in your product,Neutral,2026-11-22 08:50:00.083701
+MSG6_3,CUST006,WhatsApp,Please share the price details,Neutral,2026-11-23 08:50:00.083701
+MSG7_1,CUST007,Call,I am not satisfied with the service,Neutral,2026-12-03 08:50:00.083701
+MSG7_2,CUST007,Call,I am not satisfied with the service,Neutral,2026-12-04 08:50:00.083701
+MSG7_3,CUST007,Call,I am not satisfied with the service,Neutral,2026-12-05 08:50:00.083701
+MSG8_1,CUST008,Call,I am interested in your product,Negative,2026-09-28 08:50:00.083701
+MSG9_1,CUST009,Call,I need more information,Negative,2026-09-26 08:50:00.083701
+MSG9_2,CUST009,Call,I am interested in your product,Negative,2026-09-27 08:50:00.083701
+MSG10_1,CUST010,Call,I need more information,Positive,2026-10-17 08:50:00.083701
+MSG11_1,CUST011,WhatsApp,I am happy with your service,Neutral,2026-11-22 08:50:00.083701
+MSG11_2,CUST011,WhatsApp,I am not satisfied with the service,Neutral,2026-11-23 08:50:00.083701
+MSG11_3,CUST011,WhatsApp,I am interested in your product,Neutral,2026-11-24 08:50:00.083701
+MSG12_1,CUST012,Call,I am not satisfied with the service,Neutral,2026-11-11 08:50:00.083701
+MSG12_2,CUST012,Call,I am interested in your product,Neutral,2026-11-12 08:50:00.083701
+MSG12_3,CUST012,Call,I need more information,Neutral,2026-11-13 08:50:00.083701
+MSG13_1,CUST013,WhatsApp,I am happy with your service,Positive,2026-11-08 08:50:00.083701
+MSG13_2,CUST013,WhatsApp,I am not satisfied with the service,Positive,2026-11-09 08:50:00.083701
+MSG13_3,CUST013,WhatsApp,I need more information,Positive,2026-11-10 08:50:00.083701
+MSG14_1,CUST014,WhatsApp,I am interested in your product,Neutral,2026-10-29 08:50:00.083701
+MSG15_1,CUST015,Call,I am not satisfied with the service,Neutral,2026-12-02 08:50:00.083701
+MSG15_2,CUST015,Call,Please share the price details,Neutral,2026-12-03 08:50:00.083701
+MSG15_3,CUST015,Call,I am not satisfied with the service,Neutral,2026-12-04 08:50:00.083701
+MSG16_1,CUST016,Call,I am happy with your service,Neutral,2026-10-27 08:50:00.083701
+MSG16_2,CUST016,Call,I am interested in your product,Neutral,2026-10-28 08:50:00.083701
+MSG17_1,CUST017,Call,I am interested in your product,Negative,2026-11-24 08:50:00.083701
+MSG18_1,CUST018,WhatsApp,I am not satisfied with the service,Positive,2026-11-20 08:50:00.083701
+MSG19_1,CUST019,Call,I need more information,Positive,2026-11-05 08:50:00.083701
+MSG20_1,CUST020,WhatsApp,I need more information,Positive,2026-09-28 08:50:00.083701
+MSG21_1,CUST021,WhatsApp,I need more information,Neutral,2026-09-30 08:50:00.083701
+MSG21_2,CUST021,WhatsApp,I need more information,Neutral,2026-10-01 08:50:00.083701
+MSG21_3,CUST021,WhatsApp,I need more information,Neutral,2026-10-02 08:50:00.083701
+MSG22_1,CUST022,Call,I am interested in your product,Neutral,2026-10-22 08:50:00.083701
+MSG23_1,CUST023,Call,I need more information,Positive,2026-11-25 08:50:00.083701
+MSG23_2,CUST023,Call,I am happy with your service,Positive,2026-11-26 08:50:00.083701
+MSG24_1,CUST024,WhatsApp,I need more information,Positive,2026-11-24 08:50:00.083701
+MSG24_2,CUST024,WhatsApp,Please share the price details,Positive,2026-11-25 08:50:00.083701
+MSG25_1,CUST025,Call,I am happy with your service,Negative,2026-12-05 08:50:00.083701
+MSG26_1,CUST026,Call,I need more information,Positive,2026-10-02 08:50:00.083701
+MSG26_2,CUST026,Call,Please share the price details,Positive,2026-10-03 08:50:00.083701
+MSG26_3,CUST026,Call,I am not satisfied with the service,Positive,2026-10-04 08:50:00.083701
+MSG27_1,CUST027,Call,I need more information,Neutral,2026-12-06 08:50:00.083701
+MSG27_2,CUST027,Call,Please share the price details,Neutral,2026-12-07 08:50:00.083701
+MSG28_1,CUST028,WhatsApp,Please share the price details,Neutral,2026-10-20 08:50:00.083701
+MSG28_2,CUST028,WhatsApp,I am interested in your product,Neutral,2026-10-21 08:50:00.083701
+MSG29_1,CUST029,Call,Please share the price details,Positive,2026-10-28 08:50:00.083701
+MSG29_2,CUST029,Call,I am not satisfied with the service,Positive,2026-10-29 08:50:00.083701
+MSG29_3,CUST029,Call,I am happy with your service,Positive,2026-10-30 08:50:00.083701
+MSG30_1,CUST030,Call,I am happy with your service,Positive,2026-09-16 08:50:00.083701
+MSG30_2,CUST030,Call,I am interested in your product,Positive,2026-09-17 08:50:00.083701
+MSG30_3,CUST030,Call,I am interested in your product,Positive,2026-09-18 08:50:00.083701
+MSG31_1,CUST031,WhatsApp,I need more information,Negative,2026-10-23 08:50:00.083701
+MSG31_2,CUST031,WhatsApp,Please share the price details,Negative,2026-10-24 08:50:00.083701
+MSG31_3,CUST031,WhatsApp,I am happy with your service,Negative,2026-10-25 08:50:00.083701
+MSG32_1,CUST032,Call,I am happy with your service,Neutral,2026-09-18 08:50:00.083701
+MSG32_2,CUST032,Call,I need more information,Neutral,2026-09-19 08:50:00.083701
+MSG32_3,CUST032,Call,Please share the price details,Neutral,2026-09-20 08:50:00.083701
+MSG33_1,CUST033,Call,I am happy with your service,Neutral,2026-09-16 08:50:00.083701
+MSG34_1,CUST034,Call,I need more information,Neutral,2026-10-13 08:50:00.083701
+MSG34_2,CUST034,Call,I am happy with your service,Neutral,2026-10-14 08:50:00.083701
+MSG34_3,CUST034,Call,I am interested in your product,Neutral,2026-10-15 08:50:00.083701
+MSG35_1,CUST035,WhatsApp,I need more information,Positive,2026-11-23 08:50:00.083701
+MSG35_2,CUST035,WhatsApp,Please share the price details,Positive,2026-11-24 08:50:00.083701
+MSG36_1,CUST036,WhatsApp,Please share the price details,Positive,2026-11-28 08:50:00.083701
+MSG36_2,CUST036,WhatsApp,I am interested in your product,Positive,2026-11-29 08:50:00.083701
+MSG36_3,CUST036,WhatsApp,I am not satisfied with the service,Positive,2026-11-30 08:50:00.083701
+MSG37_1,CUST037,Call,Please share the price details,Neutral,2026-10-16 08:50:00.083701
+MSG37_2,CUST037,Call,I am happy with your service,Neutral,2026-10-17 08:50:00.083701
+MSG38_1,CUST038,WhatsApp,Please share the price details,Negative,2026-11-05 08:50:00.083701
+MSG39_1,CUST039,Call,I am interested in your product,Positive,2026-10-30 08:50:00.083701
+MSG39_2,CUST039,Call,I need more information,Positive,2026-10-31 08:50:00.083701
+MSG39_3,CUST039,Call,I am not satisfied with the service,Positive,2026-11-01 08:50:00.083701
+MSG40_1,CUST040,Call,I am not satisfied with the service,Negative,2026-10-19 08:50:00.083701
+MSG41_1,CUST041,Call,I am not satisfied with the service,Negative,2026-11-25 08:50:00.083701
+MSG41_2,CUST041,Call,Please share the price details,Negative,2026-11-26 08:50:00.083701
+MSG41_3,CUST041,Call,I am not satisfied with the service,Negative,2026-11-27 08:50:00.083701
+MSG42_1,CUST042,Call,I am happy with your service,Negative,2026-10-31 08:50:00.083701
+MSG42_2,CUST042,Call,I am interested in your product,Negative,2026-11-01 08:50:00.083701
+MSG43_1,CUST043,WhatsApp,I need more information,Positive,2026-09-19 08:50:00.083701
+MSG44_1,CUST044,WhatsApp,I need more information,Neutral,2026-09-30 08:50:00.083701
+MSG44_2,CUST044,WhatsApp,I am interested in your product,Neutral,2026-10-01 08:50:00.083701
+MSG44_3,CUST044,WhatsApp,Please share the price details,Neutral,2026-10-02 08:50:00.083701
+MSG45_1,CUST045,Call,Please share the price details,Negative,2026-09-29 08:50:00.083701
+MSG45_2,CUST045,Call,I am interested in your product,Negative,2026-09-30 08:50:00.083701
+MSG45_3,CUST045,Call,I am happy with your service,Negative,2026-10-01 08:50:00.083701
+MSG46_1,CUST046,Call,I am happy with your service,Positive,2026-09-18 08:50:00.083701
+MSG46_2,CUST046,Call,I am not satisfied with the service,Positive,2026-09-19 08:50:00.083701
+MSG47_1,CUST047,Call,I am interested in your product,Negative,2026-09-24 08:50:00.083701
+MSG48_1,CUST048,Call,Please share the price details,Negative,2026-09-30 08:50:00.083701
+MSG48_2,CUST048,Call,I am happy with your service,Negative,2026-10-01 08:50:00.083701
+MSG49_1,CUST049,Call,I am not satisfied with the service,Positive,2026-10-01 08:50:00.083701
+MSG49_2,CUST049,Call,I am not satisfied with the service,Positive,2026-10-02 08:50:00.083701
+MSG49_3,CUST049,Call,I need more information,Positive,2026-10-03 08:50:00.083701
+MSG50_1,CUST050,WhatsApp,I need more information,Negative,2026-11-30 08:50:00.083701
+MSG50_2,CUST050,WhatsApp,I am happy with your service,Negative,2026-12-01 08:50:00.083701
+MSG51_1,CUST051,Call,I need more information,Positive,2026-11-07 08:50:00.083701
+MSG52_1,CUST052,Call,Please share the price details,Positive,2026-11-06 08:50:00.083701
+MSG52_2,CUST052,Call,I am happy with your service,Positive,2026-11-07 08:50:00.083701
+MSG53_1,CUST053,WhatsApp,I need more information,Neutral,2026-12-05 08:50:00.083701
+MSG54_1,CUST054,Call,I need more information,Negative,2026-11-18 08:50:00.083701
+MSG55_1,CUST055,Call,I need more information,Neutral,2026-12-01 08:50:00.083701
+MSG56_1,CUST056,Call,Please share the price details,Neutral,2026-11-02 08:50:00.083701
+MSG56_2,CUST056,Call,I am happy with your service,Neutral,2026-11-03 08:50:00.083701
+MSG56_3,CUST056,Call,I am interested in your product,Neutral,2026-11-04 08:50:00.083701
+MSG57_1,CUST057,WhatsApp,Please share the price details,Negative,2026-11-21 08:50:00.083701
+MSG58_1,CUST058,WhatsApp,Please share the price details,Negative,2026-11-08 08:50:00.083701
+MSG58_2,CUST058,WhatsApp,I am happy with your service,Negative,2026-11-09 08:50:00.083701
+MSG58_3,CUST058,WhatsApp,Please share the price details,Negative,2026-11-10 08:50:00.083701
+MSG59_1,CUST059,Call,I need more information,Negative,2026-09-26 08:50:00.083701
+MSG59_2,CUST059,Call,I need more information,Negative,2026-09-27 08:50:00.083701
+MSG60_1,CUST060,WhatsApp,I am happy with your service,Positive,2026-10-17 08:50:00.083701
+MSG61_1,CUST061,Call,I am happy with your service,Neutral,2026-11-06 08:50:00.083701
+MSG61_2,CUST061,Call,I am not satisfied with the service,Neutral,2026-11-07 08:50:00.083701
+MSG62_1,CUST062,Call,I am happy with your service,Neutral,2026-09-14 08:50:00.083701
+MSG62_2,CUST062,Call,I am happy with your service,Neutral,2026-09-15 08:50:00.083701
+MSG63_1,CUST063,WhatsApp,I am not satisfied with the service,Negative,2026-09-18 08:50:00.083701
+MSG63_2,CUST063,WhatsApp,I am interested in your product,Negative,2026-09-19 08:50:00.083701
+MSG64_1,CUST064,WhatsApp,Please share the price details,Positive,2026-11-05 08:50:00.083701
+MSG64_2,CUST064,WhatsApp,I am happy with your service,Positive,2026-11-06 08:50:00.083701
+MSG64_3,CUST064,WhatsApp,I need more information,Positive,2026-11-07 08:50:00.083701
+MSG65_1,CUST065,WhatsApp,I am happy with your service,Neutral,2026-11-27 08:50:00.083701
+MSG65_2,CUST065,WhatsApp,I am not satisfied with the service,Neutral,2026-11-28 08:50:00.083701
+MSG65_3,CUST065,WhatsApp,I am not satisfied with the service,Neutral,2026-11-29 08:50:00.083701
+MSG66_1,CUST066,WhatsApp,I am not satisfied with the service,Neutral,2026-10-23 08:50:00.083701
+MSG66_2,CUST066,WhatsApp,I am happy with your service,Neutral,2026-10-24 08:50:00.083701
+MSG67_1,CUST067,Call,Please share the price details,Negative,2026-11-22 08:50:00.083701
+MSG67_2,CUST067,Call,Please share the price details,Negative,2026-11-23 08:50:00.083701
+MSG68_1,CUST068,Call,I need more information,Negative,2026-10-12 08:50:00.083701
+MSG69_1,CUST069,Call,I need more information,Neutral,2026-12-10 08:50:00.083701
+MSG69_2,CUST069,Call,I am not satisfied with the service,Neutral,2026-12-11 08:50:00.083701
+MSG70_1,CUST070,Call,I am happy with your service,Neutral,2026-11-01 08:50:00.083701
+MSG71_1,CUST071,WhatsApp,I am happy with your service,Negative,2026-09-21 08:50:00.083701
+MSG72_1,CUST072,Call,I am interested in your product,Neutral,2026-10-17 08:50:00.083701
+MSG73_1,CUST073,Call,I am happy with your service,Negative,2026-09-21 08:50:00.083701
+MSG73_2,CUST073,Call,I need more information,Negative,2026-09-22 08:50:00.083701
+MSG74_1,CUST074,Call,I am not satisfied with the service,Negative,2026-09-21 08:50:00.083701
+MSG74_2,CUST074,Call,I am interested in your product,Negative,2026-09-22 08:50:00.083701
+MSG75_1,CUST075,Call,I am not satisfied with the service,Neutral,2026-09-29 08:50:00.083701
+MSG75_2,CUST075,Call,I am happy with your service,Neutral,2026-09-30 08:50:00.083701
+MSG75_3,CUST075,Call,I am interested in your product,Neutral,2026-10-01 08:50:00.083701
+MSG76_1,CUST076,WhatsApp,I am interested in your product,Neutral,2026-09-25 08:50:00.083701
+MSG76_2,CUST076,WhatsApp,I am interested in your product,Neutral,2026-09-26 08:50:00.083701
+MSG76_3,CUST076,WhatsApp,I am happy with your service,Neutral,2026-09-27 08:50:00.083701
+MSG77_1,CUST077,WhatsApp,I need more information,Neutral,2026-11-30 08:50:00.083701
+MSG78_1,CUST078,Call,I am not satisfied with the service,Positive,2026-11-04 08:50:00.083701
+MSG79_1,CUST079,Call,I am happy with your service,Negative,2026-10-04 08:50:00.083701
+MSG79_2,CUST079,Call,I am interested in your product,Negative,2026-10-05 08:50:00.083701
+MSG80_1,CUST080,Call,I am not satisfied with the service,Positive,2026-09-24 08:50:00.083701
+MSG80_2,CUST080,Call,I am interested in your product,Positive,2026-09-25 08:50:00.083701
+MSG80_3,CUST080,Call,Please share the price details,Positive,2026-09-26 08:50:00.083701
+MSG81_1,CUST081,WhatsApp,I need more information,Neutral,2026-11-29 08:50:00.083701
+MSG81_2,CUST081,WhatsApp,I am not satisfied with the service,Neutral,2026-11-30 08:50:00.083701
+MSG82_1,CUST082,Call,I am not satisfied with the service,Positive,2026-09-24 08:50:00.083701
+MSG82_2,CUST082,Call,Please share the price details,Positive,2026-09-25 08:50:00.083701
+MSG83_1,CUST083,Call,Please share the price details,Positive,2026-12-04 08:50:00.083701
+MSG83_2,CUST083,Call,I need more information,Positive,2026-12-05 08:50:00.083701
+MSG83_3,CUST083,Call,I am interested in your product,Positive,2026-12-06 08:50:00.083701
+MSG84_1,CUST084,WhatsApp,Please share the price details,Neutral,2026-09-30 08:50:00.083701
+MSG84_2,CUST084,WhatsApp,I need more information,Neutral,2026-10-01 08:50:00.083701
+MSG85_1,CUST085,Call,Please share the price details,Positive,2026-11-19 08:50:00.083701
+MSG85_2,CUST085,Call,I need more information,Positive,2026-11-20 08:50:00.083701
+MSG86_1,CUST086,WhatsApp,I need more information,Negative,2026-10-19 08:50:00.083701
+MSG86_2,CUST086,WhatsApp,Please share the price details,Negative,2026-10-20 08:50:00.083701
+MSG87_1,CUST087,WhatsApp,I am interested in your product,Negative,2026-12-04 08:50:00.083701
+MSG88_1,CUST088,Call,I need more information,Negative,2026-09-23 08:50:00.083701
+MSG88_2,CUST088,Call,I am not satisfied with the service,Negative,2026-09-24 08:50:00.083701
+MSG88_3,CUST088,Call,I am interested in your product,Negative,2026-09-25 08:50:00.083701
+MSG89_1,CUST089,Call,I am happy with your service,Negative,2026-11-12 08:50:00.083701
+MSG89_2,CUST089,Call,I am happy with your service,Negative,2026-11-13 08:50:00.083701
+MSG90_1,CUST090,WhatsApp,I am interested in your product,Positive,2026-12-01 08:50:00.083701
+MSG90_2,CUST090,WhatsApp,I need more information,Positive,2026-12-02 08:50:00.083701
+MSG90_3,CUST090,WhatsApp,I need more information,Positive,2026-12-03 08:50:00.083701
+MSG91_1,CUST091,Call,I am not satisfied with the service,Negative,2026-12-05 08:50:00.083701
+MSG91_2,CUST091,Call,Please share the price details,Negative,2026-12-06 08:50:00.083701
+MSG91_3,CUST091,Call,I am interested in your product,Negative,2026-12-07 08:50:00.083701
+MSG92_1,CUST092,Call,I need more information,Negative,2026-09-29 08:50:00.083701
+MSG92_2,CUST092,Call,I am interested in your product,Negative,2026-09-30 08:50:00.083701
+MSG92_3,CUST092,Call,I need more information,Negative,2026-10-01 08:50:00.083701
+MSG93_1,CUST093,Call,I am interested in your product,Positive,2026-10-29 08:50:00.083701
+MSG94_1,CUST094,Call,I am interested in your product,Negative,2026-10-14 08:50:00.083701
+MSG94_2,CUST094,Call,I am interested in your product,Negative,2026-10-15 08:50:00.083701
+MSG94_3,CUST094,Call,Please share the price details,Negative,2026-10-16 08:50:00.083701
+MSG95_1,CUST095,Call,I am interested in your product,Negative,2026-09-18 08:50:00.083701
+MSG95_2,CUST095,Call,I am happy with your service,Negative,2026-09-19 08:50:00.083701
+MSG96_1,CUST096,Call,I am happy with your service,Positive,2026-09-26 08:50:00.083701
+MSG97_1,CUST097,Call,I need more information,Neutral,2026-11-19 08:50:00.083701
+MSG97_2,CUST097,Call,I am happy with your service,Neutral,2026-11-20 08:50:00.083701
+MSG97_3,CUST097,Call,I am interested in your product,Neutral,2026-11-21 08:50:00.083701
+MSG98_1,CUST098,WhatsApp,I am interested in your product,Neutral,2026-11-01 08:50:00.083701
+MSG98_2,CUST098,WhatsApp,I am happy with your service,Neutral,2026-11-02 08:50:00.083701
+MSG99_1,CUST099,Call,I am not satisfied with the service,Positive,2026-11-30 08:50:00.083701
+MSG100_1,CUST100,WhatsApp,Please share the price details,Neutral,2026-12-02 08:50:00.083701
+MSG100_2,CUST100,WhatsApp,Please share the price details,Neutral,2026-12-03 08:50:00.083701
+MSG100_3,CUST100,WhatsApp,I am interested in your product,Neutral,2026-12-04 08:50:00.083701
